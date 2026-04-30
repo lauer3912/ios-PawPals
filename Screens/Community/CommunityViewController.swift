@@ -128,7 +128,7 @@ class PostCell: UITableViewCell {
         captionLabel.numberOfLines = 2
         container.addSubview(captionLabel)
         captionLabel.snp.makeConstraints { make in
-            make.top.equalTo(imageView.snp.bottom).offset(Theme.Spacing.md)
+            make.top.equalTo(postImageContainer.snp.bottom).offset(Theme.Spacing.md)
             make.leading.trailing.equalToSuperview().inset(Theme.Spacing.md)
         }
 
