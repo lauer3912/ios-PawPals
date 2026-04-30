@@ -62,7 +62,7 @@ class PostCell: UITableViewCell {
     private let iconView = UIImageView()
     private let authorLabel = UILabel()
     private let petLabel = UILabel()
-    private let imageView = UIView()
+    private let postImageContainer = UIView()
     private let captionLabel = UILabel()
     private let likesLabel = UILabel()
 
@@ -114,10 +114,10 @@ class PostCell: UITableViewCell {
             make.bottom.equalToSuperview().offset(-Theme.Spacing.sm)
         }
 
-        imageView.backgroundColor = Theme.Colors.secondary.withAlphaComponent(0.2)
-        imageView.layer.cornerRadius = Theme.CornerRadius.medium
-        container.addSubview(imageView)
-        imageView.snp.makeConstraints { make in
+        postImageContainer.backgroundColor = Theme.Colors.secondary.withAlphaComponent(0.2)
+        postImageContainer.layer.cornerRadius = Theme.CornerRadius.medium
+        container.addSubview(postImageContainer)
+        postImageContainer.snp.makeConstraints { make in
             make.top.equalTo(headerView.snp.bottom).offset(Theme.Spacing.md)
             make.leading.trailing.equalToSuperview().inset(Theme.Spacing.md)
             make.height.equalTo(120)
